@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Edit the title and description for search engines -->
+  <title>Ember — Cinematic Restaurant Template</title>
+  <meta name="description" content="A short description of your restaurant.">
+  <meta name="theme-color" content="#0a0706">
+  <meta property="og:title" content="Ember — Cinematic Restaurant Template">
+  <meta property="og:description" content="A short description of your restaurant.">
+  <meta property="og:image" content="images/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- All content (texts, images, prices, colours) lives in js/config.js -->
+
+  <div class="loader" id="loader"><div><div class="loader__dot"></div><p class="loader__text" id="loader-text"></p></div></div>
+  <div class="grain" aria-hidden="true"></div>
+  <canvas class="sparks" id="sparks" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="logo" href="#top" id="logo"></a>
+    <nav class="site-nav" id="nav" aria-label="Main"></nav>
+  </header>
+
+  <div class="progress" aria-hidden="true">
+    <span class="progress__current" id="progress-current">00</span>
+    <div class="progress__track"><div class="progress__fill"></div></div>
+    <span id="progress-total">00</span>
+    <span class="progress__name" id="progress-name"></span>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero__sticky">
+        <div id="hero-media"></div>
+        <div class="hero__vignette"></div>
+        <div class="hero__content">
+          <div class="hero__eyebrow" id="hero-eyebrow"></div>
+          <h1 class="hero__title" id="hero-title"></h1>
+          <div class="hero__subtitle" id="hero-subtitle"></div>
+        </div>
+        <div class="hero__quote"><div id="hero-quote"></div></div>
+        <div class="scroll-hint" id="scroll-hint"></div>
+      </div>
+    </section>
+
+    <!-- Scenes (generated from config.scenes) -->
+    <div id="scenes"></div>
+
+    <!-- Menu -->
+    <section class="block" id="menu">
+      <div class="block__kicker reveal" id="menu-kicker"></div>
+      <h2 class="block__title reveal" id="menu-title"></h2>
+      <p class="block__intro reveal" id="menu-intro"></p>
+      <div class="menu-grid">
+        <div class="menu-visual reveal" id="menu-visual"><div class="menu-visual__caption" id="menu-caption"></div></div>
+        <div>
+          <div class="menu-tabs" id="menu-tabs" role="tablist"></div>
+          <div class="menu-list" id="menu-list" role="tabpanel"></div>
+          <p class="menu-note" id="menu-note"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery strip -->
+    <div class="strip" id="strip"><div class="strip__track" id="strip-track"></div></div>
+
+    <!-- About / stats -->
+    <section class="block" id="about">
+      <div class="block__kicker reveal" id="about-kicker"></div>
+      <h2 class="block__title reveal" id="about-title"></h2>
+      <p class="block__intro reveal" id="about-intro"></p>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <!-- Reservation -->
+    <section class="block reservation" id="reservation">
+      <div id="reservation-media"></div>
+      <div class="block__kicker reveal" id="reservation-kicker"></div>
+      <h2 class="block__title reveal" id="reservation-title"></h2>
+      <p class="block__intro reveal" id="reservation-intro"></p>
+      <a class="btn reveal" id="reservation-btn" target="_blank" rel="noopener">
+        <span class="btn__icon" id="reservation-icon"></span>
+        <span id="reservation-btn-text"></span>
+      </a>
+      <div class="info reveal" id="info"></div>
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span id="footer-left"></span><span id="footer-right"></span></footer>
+
+  <script src="js/config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
